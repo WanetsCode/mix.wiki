@@ -1,2 +1,1 @@
-
-Mix automatically imports the Mix JS api. Just using the 	`Mix.function(params)`	 will work.  Make sure to have the nessasary permissions for each function for them to work. Different environments display different permissions to the user differently. See more in [Permissions](https://permissions)
+Mix wiki is currently in development. If you want to help us out - [Create an issue](https://github.com/WanetsCode/mix/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen)
