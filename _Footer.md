@@ -1,0 +1,2 @@
+
+Mix automatically imports the Mix JS api. Just using the 	`Mix.function(params)`	 will work.  Make sure to have the nessasary permissions for each function for them to work. Different environments display different permissions to the user differently. See more in [Permissions](https://permissions)
