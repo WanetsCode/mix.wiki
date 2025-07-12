@@ -1,1 +1,1 @@
-This page has moved - https://github.com/WanetsCode/mix/wiki/What-is-Mix?
+This page has moved - https://github.com/WanetsCode/mix/wiki/What-is-Mix%3F
