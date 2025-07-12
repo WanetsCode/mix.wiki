@@ -17,6 +17,8 @@ Mix onlt supports permissions stated [here](https://github.com/WanetsCode/mix/wi
 Check out permissions on different environments here:
 
 Android: https://developer.android.com/guide/topics/permissions/overview
+
 Apple(iOS and others): https://developer.apple.com/design/human-interface-guidelines/privacy
+
 Web(Chromium): https://developer.chrome.com/docs/extensions/reference/permissions-list 
 
